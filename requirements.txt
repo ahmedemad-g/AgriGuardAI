@@ -1,0 +1,7 @@
+# Python 3.13 on Raspberry Pi OS (used in .venv). Install with: pip install -r requirements.txt
+numpy
+opencv-python-headless
+onnxruntime
+requests
+reportlab
+pillow

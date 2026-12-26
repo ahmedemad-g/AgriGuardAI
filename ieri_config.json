@@ -1,0 +1,102 @@
+{
+  "note": "Instant risk (IERI). Temperature limits = poster Table (3). Optimum band [from literature, clipped to Table 3]. Cardinal: [min, optimum_low, optimum_high, max] in C. At the limits the score is edge_floor (an assumption), not 0.",
+  "dew_point_wet": {
+    "wet_at_depression_c": 1.0,
+    "dry_at_depression_c": 4.0
+  },
+  "mildew_rh": {
+    "zero_at": 80,
+    "full_at": 95
+  },
+  "light": {
+    "dark_below_percent": 20,
+    "bright_above_percent": 60,
+    "min_factor": 0.7
+  },
+  "levels": [
+    [
+      75,
+      "VERY HIGH"
+    ],
+    [
+      50,
+      "HIGH"
+    ],
+    [
+      25,
+      "MODERATE"
+    ],
+    [
+      0,
+      "LOW"
+    ]
+  ],
+  "diseases": {
+    "yellow_rust": {
+      "cardinal": [
+        5,
+        7,
+        12,
+        12
+      ],
+      "moisture": "leaf_wet",
+      "light": true,
+      "verified": true,
+      "refs": [
+        "Limits 5-12 C: poster Table (3)",
+        "Molecular Plant Pathology 2014 15(5):433 (germination 0 / 7-12 / 20-26 C)",
+        "Univ. of Georgia C960 (infection stops above 21-23 C)",
+        "de Vallavieille-Pope 1995 Phytopathology 85:409 (optimum 8 C, range 5-12 C)"
+      ]
+    },
+    "brown_rust": {
+      "cardinal": [
+        5,
+        15,
+        20,
+        25
+      ],
+      "moisture": "leaf_wet",
+      "light": true,
+      "verified": true,
+      "refs": [
+        "Limits 5-25 C, best about 15 C: poster Table (3)",
+        "FAO Plant Production Paper 13 (Singh et al.): germling 5 / 15-20 / 30 C, low light",
+        "de Vallavieille-Pope 1995 (optimum 15 C, range 5-25 C)"
+      ]
+    },
+    "septoria": {
+      "cardinal": [
+        15,
+        15,
+        20,
+        20
+      ],
+      "moisture": "leaf_wet",
+      "light": false,
+      "verified": false,
+      "refs": [
+        "Limits 15-20 C: poster Table (3)",
+        "Kansas State EP133: optimum 60-70 F, 6+ h wetness"
+      ]
+    },
+    "mildew": {
+      "cardinal": [
+        10,
+        15,
+        22,
+        22
+      ],
+      "moisture": "humid_air",
+      "light": false,
+      "verified": true,
+      "refs": [
+        "Limits 10-22 C: poster Table (3)",
+        "AHDB (germination 5-30 C, optimum 15 C, RH above 80 needed, above 95 optimal)",
+        "UC IPM (optimum 15-22 C, slows above 25 C)",
+        "FAO (favoured 10-22 C)"
+      ]
+    }
+  },
+  "edge_floor": 0.25
+}

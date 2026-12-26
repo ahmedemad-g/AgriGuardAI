@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets - never commit these
+.env
+*.token
+*token*.txt
+
+# Data made on the device
+logs/*
+!logs/.gitkeep
+captured_images/*
+!captured_images/.gitkeep
+test_images/*
+!test_images/.gitkeep
+camera_test.jpg
+
+# Backups and leftovers
+*_old.py
+*_before_probs.py
+agriguard_backup.py
+*.tar.gz
+*.tgz

@@ -1,0 +1,13 @@
+{
+  "_note": "Thresholds follow Table (3) of the poster. Items with verified=false are assumptions to confirm against a reference before the discussion.",
+  "interval_minutes": 15,
+  "wet_rh_percent": 90,
+  "levels": {"watch_at": 0.5, "danger_at": 1.0, "weather_can_issue_danger": false},
+  "image_channel": {"danger_conf": 85, "watch_conf": 60},
+  "diseases": {
+    "yellow_rust":    {"t_min": 5,  "t_max": 12, "moisture": "wet", "window_hours": 3, "verified": true,  "source": "Table 3; El Jarroudi 2017 (RH>92%, 4-16 C, >=4 h)"},
+    "brown_rust":     {"t_min": 5,  "t_max": 25, "moisture": "wet", "window_hours": 4, "verified": true,  "source": "Table 3 (free water 4-6 h, best about 15 C)"},
+    "mildew":         {"t_min": 10, "t_max": 22, "moisture": "humid_dry_leaf", "rh_min": 70, "window_hours": 6, "verified": false, "source": "Table 3 gives temperature only; rh_min and window are assumed"},
+    "septoria":       {"t_min": 15, "t_max": 20, "moisture": "wet", "window_hours": 6, "verified": false, "source": "Table 3 says long wetness; 6 h is assumed"}
+  }
+}

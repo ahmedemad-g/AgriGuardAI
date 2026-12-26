@@ -1,0 +1,7 @@
+{
+  "_note": "corrected = raw * scale + offset. Fill after a two-point check against a reference instrument (python3 calibrate.py).",
+  "temperature_c":    {"scale": 1.0, "offset": 0.0, "calibrated": false},
+  "humidity_percent": {"scale": 1.0, "offset": 0.0, "calibrated": false},
+  "soil_temperature_c": {"scale": 1.0, "offset": 0.0, "calibrated": false},
+  "soil_moisture":    {"scale": 1.0, "offset": 0.0, "calibrated": false}
+}

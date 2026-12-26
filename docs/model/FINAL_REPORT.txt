@@ -1,0 +1,24 @@
+AgriGuard AI - Wheat Disease Classification
+
+Model: YOLO26n-cls
+Dataset: WheatDisease v1.0
+Classes: 5
+Training Images: 3427
+Validation Images: 428
+Test Images: 428
+
+Independent Test Top-1 Accuracy: 97.43%
+Test Top-5 Accuracy: 100%
+Model Parameters: 1,532,429
+Model Size: 3.2 MB
+Input Image Size: 224x224
+
+Classes:
+brown_rust
+healthy
+mildew
+septoria
+yellow_rust
+
+Note: Hardware deployment and Raspberry Pi performance
+must be evaluated separately.
