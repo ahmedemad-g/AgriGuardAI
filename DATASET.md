@@ -25,7 +25,7 @@ Split for training: 3,427 train / 428 validation / 428 test. For training the im
 
 ## Where to get it
 
-The package is not stored in the repository because of its size (about 1.7 GB). Get it from the original links above.
+The package (about 1.7 GB) is not stored in the repository files because of its size. It is attached to the release [dataset-v1.0](https://github.com/ahmedemad-g/AgriGuardAI/releases/tag/dataset-v1.0) as `wheatdisease_v1.0.zip`. It is also available from the original sources linked above.
 
 ## Attribution
 
