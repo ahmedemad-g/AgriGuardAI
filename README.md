@@ -53,7 +53,7 @@ The bot token is read from the `BOT_TOKEN` environment variable. **Never write i
 
 ## Model
 
-YOLO26n-cls trained on the WheatDisease v1.0 dataset: 3427 training, 428 validation and 428 test images. Independent test top-1 accuracy **97.43 %**. Training notebook: `notebooks/Agriguardai.ipynb`; training outputs: `docs/model/`. This number is the model's accuracy on its test set, not a field measurement.
+YOLO26n-cls, trained on 5 classes (yellow rust, brown rust, septoria, mildew, healthy) taken from the WheatDisease v1.0 dataset: 3427 training, 428 validation and 428 test images (4283 in total). Independent test top-1 accuracy **97.43 %**. Dataset source, license (CC BY 4.0) and attribution: see [DATASET.md](DATASET.md). Training notebook: `notebooks/Agriguardai.ipynb`; training outputs: `docs/model/`. The accuracy is the model's result on its test set, not a field measurement.
 
 ## Status and limits
 
